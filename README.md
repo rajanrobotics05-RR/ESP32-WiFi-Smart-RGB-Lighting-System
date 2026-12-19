@@ -174,5 +174,7 @@ License
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
+![ESP32 Wi-Fi Smart RGB Lighting System - Rajan Robotics](ESP32_WiFi_Smart_RGB_Lighting_System.png)
+---
 
 Rajan Robotics – Vision to Reality
